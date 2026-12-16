@@ -20,7 +20,7 @@
     "patch-package": "^8.0.1",
     "prettier": "^3.9.10",
     "semantic-release": "^25.0.9",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-web-extension": "^4.5.1",
     "webextension-polyfill": "^0.12.0"
   }
