@@ -16,7 +16,7 @@
     "pinia": "3.0.4"
   },
   "devDependencies": {
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.1",
     "patch-package": "^8.0.1",
     "prettier": "^3.10.1",
     "semantic-release": "^25.0.9",
